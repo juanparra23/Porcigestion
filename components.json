@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "frontend/styles/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@/frontend/components",
+    "utils": "@/frontend/lib/cn",
+    "ui": "@/frontend/components/atoms",
+    "lib": "@/frontend/lib"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    // Match Next.js's server-only navigation entry when running outside its bundler.
+    "paths": {
+      "@/*": ["../*"],
+      "next/navigation": [
+        "../node_modules/next/dist/client/components/navigation.react-server"
+      ]
+    }
+  }
+}
